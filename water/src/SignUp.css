@@ -1,0 +1,66 @@
+.signup-container {
+  width: 380px;
+  margin: 50px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.signup-container h1 { font-size:1.8rem; margin-bottom:10px; color:#083d77; }
+.signup-container h2 { color:#2d7dd2; margin-bottom:20px; }
+
+input {
+  width: 90%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus { border-color: #2d7dd2; outline:none; }
+
+button {
+  width: 95%;
+  padding: 12px;
+  border: none;
+  background: #2d7dd2;
+  color: white;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:disabled { background: gray; cursor: not-allowed; }
+
+.error { color:red; font-size:12px; margin:4px 0 0 0; text-align:left; padding-left:10px; }
+
+/* Password eye icon */
+.password-box { position: relative; }
+.eye-icon { position: absolute; right:20px; top:14px; cursor:pointer; font-size:18px; }
+
+.toast-success {
+  position: fixed;
+  top: 50%;           /* center vertically */
+  right: 0;           /* stick to right side */
+  transform: translateY(-50%) rotate(90deg);  /* rotate text vertical top→bottom */
+  background-color: #37c86b;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  cursor: default;
+  animation: fadeIn 0.3s ease, fadeOut 0.3s 2s ease forwards;
+}
+
+/* Fade in / out animation */
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes fadeOut { from {opacity:1;} to {opacity:0;} }

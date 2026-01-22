@@ -1,0 +1,259 @@
+.login-container {
+  width: 350px;
+  margin: 70px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.login-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+form input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  outline: none;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #00aaff;
+  box-shadow: 0 0 5px #00aaff;
+}
+
+.login-btn {
+  width: 95%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  background: #00aaff;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #0088cc;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-btn {
+  width: 60%;
+  padding: 8px;
+  background: #ff9900;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #e68900;
+}
+
+
+/* Background Image Full Screen */
+.login-bg {
+  
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Login Box */
+.login-container {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(3px);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.login-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Glowing Input */
+.glow-input {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  outline: none;
+  transition: 0.5s;
+}
+
+.glow-input:focus {
+  border: 1px solid #00ddff;
+  box-shadow: 0 0 10px #00ddff;
+}
+
+/* Button Glow */
+.glow-btn {
+  transition: 0.3s;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 12px #00aaff;
+}
+
+/* Login Button */
+.login-btn {
+  width: 95%;
+  padding: 12px;
+  background: #00aaff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+/* Signup Button – Light Blue Theme */
+.signup-btn {
+  margin-top: 15px;
+  padding: 12px;
+  width: 220px;
+  border: none;
+  border-radius: 10px;
+  background: #00b7ff;       /* fresh blue */
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 0 12px rgba(0, 180, 255, 0.7);
+  animation: glowPulse 2s infinite alternate;
+}
+
+.signup-btn:hover {
+  background: #008acc;       /* darker blue on hover */
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00e4ff;
+}
+
+
+/* Forgot Password */
+.forgot {
+  margin-top: 10px;
+  color: #0077cc;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+/* Signup Button Style */
+.signup-btn {
+  margin-top: 15px;
+  padding: 12px;
+  width: 220px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(0, 200, 255, 0.8);
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 0 12px rgba(0, 180, 255, 0.7);
+  animation: glowPulse 2s infinite alternate;
+}
+
+.signup-btn:hover {
+  background: #009ed9;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00e4ff;
+}
+
+/* Glow Animation */
+@keyframes glowPulse {
+  from {
+    box-shadow: 0 0 8px rgba(0, 190, 255, 0.5);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(0, 240, 255, 1);
+  }
+}
+/* Forgot Password Button */
+.forgot-btn {
+  background: transparent;
+  border: none;
+  color: #00bcd4;
+  font-size: 15px;
+  margin-top: -5px;
+  margin-bottom: 10px;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.forgot-btn:hover {
+  color: #0097a7;
+  transform: scale(1.05);
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2196f3;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #1976d2;
+  transform: translateY(-2px);
+}
+
+/* Signup Button */
+.signup-btn {
+  margin-top: 15px;
+  background: #4caf50;
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: #388e3c;
+  transform: translateY(-2px);
+}

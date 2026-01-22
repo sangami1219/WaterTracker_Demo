@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water & Tilo Juice Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        h1, h2 { text-align: center; }
+        .products { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .product { border: 1px solid #ccc; padding: 10px; width: 200px; text-align: center; }
+        .product img { width: 100%; height: auto; }
+        form { max-width: 400px; margin: 20px auto; display: flex; flex-direction: column; gap: 10px; }
+        input, select, textarea { padding: 8px; font-size: 14px; }
+        button { padding: 10px; background: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Our Water & Tilo Juice Store!</h1>
+
+    <h2>Water Bottles</h2>
+    <div class="products">
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="300ml Water">
+            <h3>300ml Water</h3>
+            <p>₹10</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="500ml Water">
+            <h3>500ml Water</h3>
+            <p>₹15</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="1L Water">
+            <h3>1L Water</h3>
+            <p>₹25</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="2L Water">
+            <h3>2L Water</h3>
+            <p>₹40</p>
+        </div>
+    </div>
+
+    <h2>Tilo Juices & Soda</h2>
+    <div class="products">
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="Orange Juice">
+            <h3>Orange Juice</h3>
+            <p>₹20</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="Black Juice">
+            <h3>Black Juice</h3>
+            <p>₹20</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="7Up">
+            <h3>7Up</h3>
+            <p>₹25</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="Gera">
+            <h3>Gera</h3>
+            <p>₹25</p>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/150" alt="Soda">
+            <h3>Soda</h3>
+            <p>₹15</p>
+        </div>
+    </div>
+
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+        <input type="text" placeholder="Your Name" id="name" required>
+        <input type="text" placeholder="Phone Number" id="phone" required>
+        <textarea placeholder="Address" id="address" required></textarea>
+        <select id="product" required>
+            <option value="">Select Product</option>
+            <option value="300ml Water">300ml Water</option>
+            <option value="500ml Water">500ml Water</option>
+            <option value="1L Water">1L Water</option>
+            <option value="2L Water">2L Water</option>
+            <option value="Orange Juice">Orange Juice</option>
+            <option value="Black Juice">Black Juice</option>
+            <option value="7Up">7Up</option>
+            <option value="Gera">Gera</option>
+            <option value="Soda">Soda</option>
+        </select>
+        <input type="number" placeholder="Quantity" id="quantity" required>
+        <button type="submit">Submit Order</button>
+    </form>
+
+    <script>
+        const form = document.getElementById('orderForm');
+        form.addEventListener('submit', function(e){
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const address = document.getElementById('address').value;
+            const product = document.getElementById('product').value;
+            const quantity = document.getElementById('quantity').value;
+
+            alert(`Thank you ${name}! Your order for ${quantity} ${product} has been received.`);
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>

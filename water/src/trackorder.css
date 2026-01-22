@@ -1,0 +1,83 @@
+.track-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 22px;
+  background: #fff7e6;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid #ffd699;
+}
+
+.track-container h2 {
+  margin-bottom: 15px;
+  color: #ff6600;
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+
+.step {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #ffd699;
+  margin: 0 5px;
+  background-color: #ffe0b3;
+  transition: all 0.5s ease;
+  opacity: 0.5;
+  transform: translateY(20px);
+}
+
+.step.completed {
+  background-color: #ff8c1a;
+  color: white;
+  border-color: #ff6600;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delivery Person Animation */
+.delivery-animation {
+  position: relative;
+  height: 60px;
+  background: #f0f0f0;
+  border-radius: 30px;
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.delivery-person {
+  position: absolute;
+  top: 10px;
+  font-size: 32px;
+  transition: left 2s ease-in-out;
+}
+
+/* Delivery Info */
+.delivery-info {
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+/* Back Home Button */
+.back-home-btn {
+  padding: 12px 0;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff6600;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-home-btn:hover {
+  background-color: #e65c00;
+  transform: scale(1.03);
+}

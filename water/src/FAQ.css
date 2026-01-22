@@ -1,0 +1,111 @@
+/* Container styling */
+.faq-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Title */
+  .faq-title {
+    text-align: center;
+    color: #083d77;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+  }
+  
+  /* FAQ list */
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  /* Individual FAQ item */
+  .faq-item {
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+  }
+  
+  /* Question style */
+  .question {
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    padding-right: 25px;
+    transition: color 0.3s;
+  }
+  
+  .question:hover {
+    color: #1a73e8;
+  }
+  
+  .toggle-symbol {
+    position: absolute;
+    right: 0;
+    color: #083d77;
+    font-size: 1.5rem;
+  }
+  
+  /* Answer style */
+  .answer {
+    margin-top: 10px;
+    line-height: 1.7;
+    color: #555555;
+    transition: all 0.3s ease;
+  }
+  
+  /* Floating Live Chat Button */
+  .floating-chat {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1000;
+  }
+  
+  .floating-chat:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .faq-container {
+      padding: 20px 15px;
+    }
+  
+    .floating-chat {
+      padding: 12px 18px;
+      font-size: 0.9rem;
+    }
+  }
+  .floating-chat {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: transform 0.2s;
+  }
+  
+  .floating-chat:hover {
+    transform: scale(1.1);
+  }
+  
